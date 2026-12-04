@@ -1,0 +1,16 @@
+---
+name: ffmt
+description: A fast Fortran formatter, written in Rust.
+homepage: https://github.com/sbryngelson/ffmt
+licenses:
+  - MIT
+languages:
+  - Fortran
+categories:
+  - Formatter
+
+source:
+  id: pkg:pypi/ffmt@0.5.0
+
+bin:
+  ffmt: pypi:ffmt
